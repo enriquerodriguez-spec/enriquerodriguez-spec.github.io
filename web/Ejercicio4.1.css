@@ -25,3 +25,30 @@ font-weight: bold;
 text-shadow: 2px 2px 4px green;
 
 }
+
+#caja1 {
+    display: inline-block;
+    vertical-align: top;
+    width: 400px;
+    height: 200px;
+    background-color: #c2cc8e;
+    border-radius: 15px;
+}
+
+#caja2 {
+    display: inline-block;
+    vertical-align: top;
+    width: 400px;
+    height: 200px;
+    background-color: #8ecfc0;
+    border-radius: 15px;
+}
+
+#caja3 {
+    display: inline-block;
+    vertical-align: top;
+    width: 400px;
+    height: 200px;
+    background-color: #c68ed1;
+    border-radius: 15px;
+}
